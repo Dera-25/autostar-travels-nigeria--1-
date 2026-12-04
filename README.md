@@ -37,7 +37,7 @@ This project is a modern, responsive React landing page built to showcase Autost
 - **Fleet:** Executive air-conditioned Toyota Sienna vehicles
 - **Branches:**
   - **Enugu** — No.58 Abakaliki Rd, Ogui, Enugu, Enugu State
-  - **Abuja** — IDE Shopping Plaza, 484 Obafemi Awolowo Wy, District, Abuja, Federal Capital Territory
+  - **Abuja** — No.25 A E Ekukinam Street, Beside Zenith Bank, Utako Market Road, Utako, Abuja
   - **Lagos** — No.18 Ikorodu Rd, Jibowu, Yaba, Lagos State
 - **Support Hours:** 7:00 AM — 9:00 PM daily
 

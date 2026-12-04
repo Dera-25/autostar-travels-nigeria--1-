@@ -12,7 +12,7 @@ const branches = [
   },
   {
     city: 'Abuja',
-    address: 'IDE Shopping Plaza, 484 Obafemi Awolowo Wy, District, Abuja, Federal Capital Territory',
+    address: 'No.25 A E Ekukinam Street, Beside Zenith Bank, Utako Market Road, Utako, Abuja',
     phone: '+2348132534835',
     email: 'abuja@autostar.ng',
     whatsapp: '+2348132534835'
