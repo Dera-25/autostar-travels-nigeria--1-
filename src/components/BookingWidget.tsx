@@ -51,6 +51,9 @@ export default function BookingWidget() {
     if (from === 'Enugu' && to === 'Lagos') {
       return tripType === 'Executive' ? 65000 : 60000;
     }
+    if (from === 'Abuja') {
+      return tripType === 'Executive' ? 80000 : 70000;
+    }
     return tripType === 'Executive' ? 70000 : 60000;
   };
 
